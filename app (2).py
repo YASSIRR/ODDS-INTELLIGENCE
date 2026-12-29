@@ -1,1 +1,3 @@
-py -m streamlit run "app (2).py"
+import streamlit as st
+import requests
+import pandas as pd
